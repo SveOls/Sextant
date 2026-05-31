@@ -1,0 +1,13 @@
+{
+  "code": "sextant",
+  "class": "sextant.sextant",
+  "texture": { "base": "item/sextant.png" },
+  "creativeinventory": {
+    "general": ["*"],
+    "items": ["*"]
+  },
+  "maxstacksize": 1,
+  	"attributes": {
+		  "rackable": true
+	}
+}

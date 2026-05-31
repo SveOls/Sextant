@@ -1,0 +1,13 @@
+{
+    "type": "Code",
+    "modid": "sextant",
+    "name": "Sextant",
+    "authors": [
+        "klarken1"
+    ],
+    "description": "Just a sextant PNG that measures the camera pitch",
+    "version": "1.0.3",
+    "dependencies": {
+        "game": "1.22.0"
+    }
+}
